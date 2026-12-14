@@ -1,6 +1,6 @@
-# TypeScript Practice
+# TypeScript
 
-Personal TypeScript practice files organized by topic, from basics to advanced concepts.
+A collection of TypeScript practice programs, mini-projects, and notes from my learning journey.
 
 ## Compile & Run
 
