@@ -1,0 +1,3 @@
+let userName:string = "Hello Akanksha Maurya";
+
+console.log(userName);
